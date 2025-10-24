@@ -1,0 +1,38 @@
+# Data files (will be fetched live)
+data/*.csv
+!data/.gitkeep
+
+# Trained models (will be generated)
+models/*.pkl
+!models/.gitkeep
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Streamlit cache
+.streamlit/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
